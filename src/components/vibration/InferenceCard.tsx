@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Database, Play, AlertCircle, CheckCircle2, Zap, Timer, BarChart3, Loader2 } from "lucide-react";
+import { AlertCircle, CheckCircle2, Zap, Timer, BarChart3, Loader2, Play } from "lucide-react";
 import { TrainedModel, runInference, InferenceResult } from "@/lib/models/anomaly-model";
 import { useToast } from "@/hooks/use-toast";
 

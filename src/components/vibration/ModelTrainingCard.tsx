@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import { Label } from "@/components/ui/label";
-import { BrainCircuit, Cpu, Loader2, Save, Settings2 } from "lucide-react";
+import { BrainCircuit, Loader2, Settings2 } from "lucide-react";
 import { ModelHyperparameters, trainAnomalyModel, TrainedModel } from "@/lib/models/anomaly-model";
 import { saveTrainedModel } from "@/app/lib/vibration-store";
 import { useToast } from "@/hooks/use-toast";

@@ -10,7 +10,7 @@ import { InferenceCard } from '@/components/vibration/InferenceCard';
 import { saveCollectedData, getStoredData, getTrainedModel, CollectedEntry } from '@/app/lib/vibration-store';
 import { TrainedModel } from '@/lib/models/anomaly-model';
 import { useToast } from '@/hooks/use-toast';
-import { Activity, LayoutDashboard, Settings, Info, Cpu, BrainCircuit } from "lucide-react";
+import { Activity, LayoutDashboard, Settings, BrainCircuit } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function VibraMonitor() {
